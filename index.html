@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Epoxy Kiss — вироби з епоксидної смоли й живих квітів, Вінниця</title>
+<meta name="claude:search" content="Лендінг майстерні епоксидної смоли: збереження весільних букетів, столики, годинники й декор під замовлення, майстер-класи й онлайн-навчання. Світла ніжна сторінка з фото робіт, цінами, каталогом із фільтрами, FAQ і кнопкою написати в Direct.">
+<meta name="description" content="Збереження весільних букетів у смолі, столики, годинники й декор під замовлення. Майстер-класи у Вінниці та онлайн-навчання. Майстриня Світлана, 5 років у смолі.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f2ec; --paper:#fffcf8; --blush:#f1e3df; --ink:#2f2427; --muted:#76666a;
+  --rose:#a8646f; --rose-d:#8d4f5a; --gold:#b9975e; --line:#e4d6cf; --plum:#2f2427;
+  --hf:'Cormorant Garamond',Georgia,serif; --bf:'Jost',system-ui,sans-serif;
+  --s:max(1px,min(calc(100vw / 1280),calc(100svh / 800)));
+  --edge:max(calc(20*var(--s)),calc((100vw - calc(1200*var(--s)))/2)); --r:calc(18*var(--s));
+}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:300 calc(17*var(--s))/1.65 var(--bf);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--hf);font-weight:500;line-height:1.08;letter-spacing:-.005em}
+h2{font-size:clamp(calc(34*var(--s)),4.4vw,calc(54*var(--s)))}
+h3{font-size:calc(26*var(--s))}
+p{max-width:62ch}
+.wrap{padding:0 var(--edge)}
+section{padding:calc(96*var(--s)) var(--edge)}
+.kick{font:500 calc(13*var(--s))/1 var(--bf);letter-spacing:.18em;text-transform:uppercase;color:var(--rose);margin-bottom:calc(18*var(--s))}
+.lead{font-size:calc(19*var(--s));color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:calc(10*var(--s));height:calc(52*var(--s));padding:0 calc(28*var(--s));border-radius:calc(999*var(--s));font:500 calc(15*var(--s))/1 var(--bf);letter-spacing:.04em;text-decoration:none;border:calc(1*var(--s)) solid var(--ink);cursor:pointer;transition:.3s}
+.btn.main{background:var(--rose);border-color:var(--rose);color:#fff}
+.btn.main:hover{background:var(--rose-d);border-color:var(--rose-d)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--bg)}
+.ph{overflow:hidden;border-radius:var(--r);background:var(--blush)}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s ease}
+.ph:hover img{transform:scale(1.05)}
+
+/* анонс */
+.ann{background:var(--plum);color:#f3e7e2;text-align:center;font-size:calc(14*var(--s));padding:calc(11*var(--s)) calc(16*var(--s));letter-spacing:.02em}
+.ann a{color:#f0c9cf;text-underline-offset:calc(3*var(--s))}
+
+/* шапка */
+header{position:sticky;top:0;z-index:40;background:rgba(247,242,236,.92);backdrop-filter:blur(calc(10*var(--s)));border-bottom:calc(1*var(--s)) solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:calc(24*var(--s));padding:calc(14*var(--s)) var(--edge)}
+.logo{font:500 calc(27*var(--s))/1 var(--hf);text-decoration:none;letter-spacing:.01em}
+.logo i{color:var(--rose);font-style:italic}
+nav{display:flex;gap:calc(26*var(--s));font-size:calc(15*var(--s))}
+nav a{text-decoration:none;color:var(--muted);transition:.2s;white-space:nowrap}
+nav a:hover{color:var(--ink)}
+.hd .btn{height:calc(44*var(--s));padding:0 calc(20*var(--s));font-size:calc(14*var(--s))}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1.02fr 1fr;gap:calc(64*var(--s));align-items:center;padding-top:calc(72*var(--s));padding-bottom:calc(88*var(--s))}
+.hero h1{font-size:clamp(calc(44*var(--s)),5.6vw,calc(76*var(--s)));margin-bottom:calc(24*var(--s))}
+.hero h1 em{color:var(--rose);font-style:italic}
+.hero .lead{margin-bottom:calc(34*var(--s))}
+.hero .cta{display:flex;flex-wrap:wrap;gap:calc(12*var(--s));margin-bottom:calc(34*var(--s))}
+.hero .note{font-size:calc(14*var(--s));color:var(--muted);display:flex;gap:calc(10*var(--s));align-items:center}
+.hero .note:before{content:"";width:calc(28*var(--s));height:calc(1*var(--s));background:var(--gold)}
+.hv{position:relative;display:grid;grid-template-columns:1fr .62fr;gap:calc(16*var(--s));align-items:end}
+.hv .big{aspect-ratio:3/4;border-radius:calc(240*var(--s)) calc(240*var(--s)) var(--r) var(--r)}
+.hv .side{display:grid;gap:calc(16*var(--s))}
+.hv .side .ph{aspect-ratio:3/4}
+.hv .cap{font-size:calc(13*var(--s));color:var(--muted);line-height:1.4}
+.hv .cap b{display:block;font:500 calc(20*var(--s))/1.15 var(--hf);color:var(--ink);margin-bottom:calc(4*var(--s))}
+
+/* переваги */
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:0;padding-top:0;padding-bottom:0}
+.facts div{padding:calc(34*var(--s)) calc(28*var(--s));border-top:calc(1*var(--s)) solid var(--line);border-bottom:calc(1*var(--s)) solid var(--line)}
+.facts div+div{border-left:calc(1*var(--s)) solid var(--line)}
+.facts b{display:block;font:500 calc(24*var(--s))/1.15 var(--hf);margin-bottom:calc(8*var(--s))}
+.facts span{font-size:calc(15*var(--s));color:var(--muted)}
+
+/* весільні букети */
+.wed{display:grid;grid-template-columns:1fr 1.05fr;gap:calc(72*var(--s));align-items:start}
+.wed .gal{display:grid;grid-template-columns:1fr 1fr;gap:calc(16*var(--s));position:sticky;top:calc(100*var(--s))}
+.wed .gal .ph{aspect-ratio:3/4}
+.wed .gal .ph:first-child{grid-column:1/3;aspect-ratio:16/11}
+.wed .gal .ph:first-child img{object-position:50% 45%}
+.wed h2{margin-bottom:calc(20*var(--s))}
+.wed-note{margin-top:calc(14*var(--s));font-size:calc(16*var(--s));color:var(--muted)}
+.steps{list-style:none;margin:calc(36*var(--s)) 0 calc(40*var(--s));border-left:calc(1*var(--s)) solid var(--gold);padding-left:calc(28*var(--s));display:grid;gap:calc(22*var(--s))}
+.steps li{position:relative}
+.steps li:before{content:"";position:absolute;left:calc(-34*var(--s));top:calc(9*var(--s));width:calc(11*var(--s));height:calc(11*var(--s));border-radius:50%;background:var(--bg);border:calc(1*var(--s)) solid var(--gold)}
+.steps b{display:block;font:500 calc(22*var(--s))/1.2 var(--hf);margin-bottom:calc(2*var(--s))}
+.steps span{color:var(--muted);font-size:calc(16*var(--s))}
+.price{background:var(--paper);border:calc(1*var(--s)) solid var(--line);border-radius:var(--r);padding:calc(30*var(--s)) calc(32*var(--s));margin-bottom:calc(28*var(--s))}
+.price h3{margin-bottom:calc(14*var(--s))}
+.price ul{list-style:none}
+.price li{display:flex;justify-content:space-between;gap:calc(16*var(--s));padding:calc(12*var(--s)) 0;border-bottom:calc(1*var(--s)) dashed var(--line);font-size:calc(16*var(--s))}
+.price li:last-child{border-bottom:0}
+.price li b{font-weight:500;white-space:nowrap}
+.price small{display:block;color:var(--muted);font-size:calc(14*var(--s));margin-top:calc(12*var(--s))}
+
+/* каталог */
+.cat{background:var(--paper)}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:calc(32*var(--s));flex-wrap:wrap;margin-bottom:calc(36*var(--s))}
+.tabs{display:flex;gap:calc(8*var(--s));flex-wrap:wrap}
+.tabs button{height:calc(42*var(--s));padding:0 calc(20*var(--s));border-radius:calc(999*var(--s));border:calc(1*var(--s)) solid var(--line);background:transparent;font:400 calc(15*var(--s))/1 var(--bf);color:var(--muted);cursor:pointer;transition:.2s}
+.tabs button.on,.tabs button:hover{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:calc(28*var(--s)) calc(20*var(--s))}
+.card .ph{aspect-ratio:4/5;margin-bottom:calc(14*var(--s))}
+.card h3{font-size:calc(22*var(--s));margin-bottom:calc(4*var(--s))}
+.card p{font-size:calc(15*var(--s));color:var(--muted);margin-bottom:calc(10*var(--s))}
+.card .pr{font-weight:500;font-size:calc(15*var(--s));margin-bottom:calc(12*var(--s))}
+.card a.ask{font-size:calc(14*var(--s));font-weight:500;color:var(--rose);text-decoration:none;border-bottom:calc(1*var(--s)) solid currentColor;padding-bottom:calc(2*var(--s))}
+.also{margin-top:calc(44*var(--s));padding:calc(24*var(--s)) calc(28*var(--s));border-radius:var(--r);background:var(--blush);display:flex;justify-content:space-between;align-items:center;gap:calc(24*var(--s));flex-wrap:wrap}
+.also p{font-size:calc(16*var(--s));max-width:none}
+
+/* процес */
+.proc{display:grid;grid-template-columns:1.1fr .9fr;gap:calc(72*var(--s));align-items:center}
+.proc .row{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(14*var(--s))}
+.proc .row .ph{aspect-ratio:3/5}
+.proc .row .ph:nth-child(2){transform:translateY(calc(36*var(--s)))}
+.proc h2{margin-bottom:calc(18*var(--s))}
+.proc ul{list-style:none;margin-top:calc(26*var(--s));display:grid;gap:calc(14*var(--s))}
+.proc li{padding-left:calc(22*var(--s));position:relative}
+.proc li:before{content:"";position:absolute;left:0;top:calc(12*var(--s));width:calc(10*var(--s));height:calc(1*var(--s));background:var(--gold)}
+
+/* навчання */
+.edu{background:var(--plum);color:#efe4df}
+.edu .kick{color:#e2aeb7}
+.edu h2{color:#fbf4ef;max-width:22ch}
+.edu .lead{color:#c9b9b5;margin-top:calc(16*var(--s))}
+.edu .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(20*var(--s));margin-top:calc(48*var(--s))}
+.ec{background:rgba(255,255,255,.05);border:calc(1*var(--s)) solid rgba(255,255,255,.12);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.ec .ph{aspect-ratio:4/3;border-radius:0}
+.ec .in{padding:calc(26*var(--s)) calc(26*var(--s)) calc(30*var(--s));display:flex;flex-direction:column;gap:calc(12*var(--s));flex:1}
+.ec h3{color:#fbf4ef}
+.ec ul{list-style:none;display:grid;gap:calc(8*var(--s));font-size:calc(15*var(--s));color:#d8c9c5}
+.ec li{padding-left:calc(18*var(--s));position:relative}
+.ec li:before{content:"";position:absolute;left:0;top:calc(11*var(--s));width:calc(8*var(--s));height:calc(1*var(--s));background:var(--gold)}
+.ec .pr{margin-top:auto;padding-top:calc(14*var(--s));font-weight:500;color:#fff}
+.ec .btn{margin-top:calc(8*var(--s));height:calc(46*var(--s));border-color:rgba(255,255,255,.35);color:#fff;background:transparent}
+.ec .btn:hover{background:#fff;color:var(--ink)}
+.edu .corp{margin-top:calc(28*var(--s));font-size:calc(15*var(--s));color:#c9b9b5}
+.edu .corp a{color:#f0c9cf}
+
+/* про мене */
+.me{display:grid;grid-template-columns:.85fr 1.15fr;gap:calc(72*var(--s));align-items:center}
+.me .ph{aspect-ratio:4/5;border-radius:var(--r) var(--r) calc(240*var(--s)) calc(240*var(--s))}
+.me .ph img{object-position:50% 30%}
+.me h2{margin-bottom:calc(22*var(--s))}
+.me p+p{margin-top:calc(16*var(--s))}
+.me .sig{margin-top:calc(28*var(--s));font:italic 400 calc(30*var(--s))/1 var(--hf);color:var(--rose)}
+
+/* відгуки */
+.rev{text-align:center;background:var(--blush);padding-top:calc(80*var(--s));padding-bottom:calc(80*var(--s))}
+.rev h2{margin-bottom:calc(16*var(--s))}
+.rev p{margin:0 auto calc(30*var(--s))}
+
+/* FAQ */
+.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:calc(72*var(--s))}
+.faq details{border-bottom:calc(1*var(--s)) solid var(--line);padding:calc(22*var(--s)) 0}
+.faq summary{list-style:none;cursor:pointer;font:500 calc(23*var(--s))/1.25 var(--hf);display:flex;justify-content:space-between;gap:calc(20*var(--s))}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";font:300 calc(26*var(--s))/1 var(--bf);color:var(--rose);transition:.3s}
+.faq details[open] summary:after{transform:rotate(45deg)}
+.faq details p{margin-top:calc(12*var(--s));color:var(--muted);font-size:calc(16*var(--s))}
+
+/* контакти */
+.end{display:grid;grid-template-columns:1.1fr .9fr;gap:calc(56*var(--s));align-items:center;background:var(--paper)}
+.end h2{margin-bottom:calc(18*var(--s))}
+.end .cta{display:flex;gap:calc(12*var(--s));flex-wrap:wrap;margin-top:calc(30*var(--s))}
+.end .ph{aspect-ratio:16/11}
+footer{padding:calc(44*var(--s)) var(--edge) calc(36*var(--s));background:var(--plum);color:#c9b9b5;font-size:calc(14*var(--s))}
+footer .big{font:500 clamp(calc(54*var(--s)),10vw,calc(140*var(--s)))/.9 var(--hf);color:#f6ede8;letter-spacing:-.01em;margin-bottom:calc(28*var(--s))}
+footer .big i{color:#e2aeb7}
+footer .fr{display:flex;justify-content:space-between;gap:calc(20*var(--s));flex-wrap:wrap}
+footer a{color:#f0c9cf;text-decoration:none}
+
+/* плаваюча кнопка */
+.fab{position:fixed;right:calc(20*var(--s));bottom:calc(20*var(--s));z-index:50;height:calc(54*var(--s));padding:0 calc(24*var(--s));border-radius:calc(999*var(--s));background:var(--rose);color:#fff;text-decoration:none;display:flex;align-items:center;gap:calc(10*var(--s));font:500 calc(15*var(--s))/1 var(--bf);box-shadow:0 calc(12*var(--s)) calc(30*var(--s)) calc(-10*var(--s)) rgba(120,50,60,.55);transition:.3s}
+.fab:hover{background:var(--rose-d)}
+.fab svg{width:calc(20*var(--s));height:calc(20*var(--s))}
+
+/* поява */
+.rv{opacity:0;transform:translateY(calc(24*var(--s)));transition:opacity .9s ease,transform .9s ease}
+.rv.in{opacity:1;transform:none}
+html.shot .rv{opacity:1;transform:none}
+html.shot header{position:relative}
+
+@media (max-width:1100px){
+  nav{display:none}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .edu .cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  section{padding:calc(68*var(--s)) var(--edge)}
+  .mnav{display:flex!important}
+  .hero,.wed,.proc,.me,.faq,.end{grid-template-columns:1fr;gap:calc(40*var(--s))}
+  .hero{padding-top:calc(28*var(--s))}
+  .hero .hv{order:-1}
+  .wed .gal{position:static}
+  .facts{grid-template-columns:1fr 1fr}
+  .facts div:nth-child(3){border-left:0}
+  .facts div:nth-child(n+3){border-top:0}
+  .grid{grid-template-columns:1fr 1fr;gap:calc(24*var(--s)) calc(14*var(--s))}
+  .edu .cols{grid-template-columns:1fr}
+  .me .ph{max-width:calc(420*var(--s))}
+}
+@media (max-width:560px){
+  body{font-size:calc(16*var(--s))}
+  .hd{padding:calc(12*var(--s)) calc(16*var(--s))}
+  .hd .btn{display:none}
+  .logo{font-size:calc(24*var(--s))}
+  .hero h1{font-size:calc(42*var(--s))}
+  .hv{grid-template-columns:1fr .55fr;gap:calc(10*var(--s))}
+  .hv .side{gap:calc(10*var(--s))}
+  .hv .cap b{font-size:calc(17*var(--s))}
+  .hero .cta .btn{flex:1 1 100%}
+  .facts div{padding:calc(22*var(--s)) calc(14*var(--s))}
+  .facts b{font-size:calc(20*var(--s))}
+  .price{padding:calc(22*var(--s)) calc(18*var(--s))}
+  .price li{font-size:calc(15*var(--s))}
+  .card h3{font-size:calc(19*var(--s))}
+  .card p{font-size:calc(14*var(--s))}
+  .proc .row .ph:nth-child(2){transform:translateY(calc(20*var(--s)))}
+  .fab{right:calc(14*var(--s));bottom:calc(14*var(--s));height:calc(50*var(--s));padding:0 calc(20*var(--s))}
+  .end .cta .btn{flex:1 1 100%}
+}
+.mnav{display:none;gap:calc(22*var(--s));overflow-x:auto;padding:0 calc(16*var(--s)) calc(12*var(--s));font-size:calc(14*var(--s));scrollbar-width:none}
+.mnav::-webkit-scrollbar{display:none}
+.mnav a{text-decoration:none;color:var(--muted);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}}
+</style>
+<script>if(/[?&]shot=1/.test(location.search))document.documentElement.classList.add('shot')</script>
+</head>
+<body>
+
+<div class="ann">Весільні букети приймаю Новою поштою з усієї України · <a href="#bouquet">як надіслати</a></div>
+
+<header>
+  <div class="hd">
+    <a class="logo" href="#top">Epoxy <i>Kiss</i></a>
+    <nav>
+      <a href="#bouquet">Весільні букети</a>
+      <a href="#catalog">Вироби</a>
+      <a href="#learn">Навчання</a>
+      <a href="#about">Про мене</a>
+      <a href="#faq">Питання</a>
+    </nav>
+    <a class="btn main" href="https://ig.me/m/epoxy_kiss" target="_blank" rel="noopener">Написати в Direct</a>
+  </div>
+  <div class="mnav">
+    <a href="#bouquet">Весільні букети</a><a href="#catalog">Вироби</a><a href="#learn">Навчання</a><a href="#about">Про мене</a><a href="#faq">Питання</a><a href="#contacts">Контакти</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="rv">
+    <div class="kick">Артстудія епоксидної смоли · Вінниця</div>
+    <h1>Живі квіти й смола: <em>речі, які зберігають</em> важливі моменти</h1>
+    <p class="lead">Зберігаю весільні букети, створюю столики, годинники й декор під замовлення. Навчаю на живих майстер-класах у Вінниці та онлайн.</p>
+    <div class="cta">
+      <a class="btn main" href="https://ig.me/m/epoxy_kiss" target="_blank" rel="noopener">Замовити виріб</a>
+      <a class="btn ghost" href="#learn">Хочу навчитися</a>
+    </div>
+    <div class="note">Світлана, 5 років працюю зі смолою · відповідаю в Direct з 8:00 до 22:00</div>
+  </div>
+  <div class="hv rv">
+    <div class="ph big"><img src="img/hero-table.jpg" alt="Столик з епоксидної смоли з рожевими квітами"></div>
+    <div class="side">
+      <div class="ph"><img src="img/bq-heart-photo.jpg" alt="Серце зі смоли з весільним букетом і фото пари"></div>
+      <div class="cap"><b>Серце з весільним букетом</b>можна додати фото й напис, від 3 800 грн</div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="facts rv">
+    <div><b>Під замовлення</b><span>з ваших квітів, фото й побажань</span></div>
+    <div><b>Гарантія 5 років</b><span>італійська смола з УФ-фільтрами не жовтіє</span></div>
+    <div><b>В одному екземплярі</b><span>двох однакових виробів не буває</span></div>
+    <div><b>По всій Україні</b><span>Новою поштою, великі годинники — застрахованим вантажем</span></div>
+  </div>
+</div>
+
+<section class="wed" id="bouquet">
+  <div class="gal rv">
+    <div class="ph"><img src="img/bq-panno.jpg" alt="Панно з весільного букета в смолі"></div>
+    <div class="ph"><img src="img/bq-heart-dark.jpg" alt="Серце зі смоли з білими трояндами"></div>
+    <div class="ph"><img src="img/bq-clock.jpg" alt="Годинник із весільним букетом у чорній смолі з позолотою"></div>
+  </div>
+  <div class="rv">
+    <div class="kick">Збереження весільного букета</div>
+    <h2>Букет нареченої, який не зів'яне</h2>
+    <p class="lead">Квіти з вашого весілля стають серцем, панно, годинником чи столиком. Вам не потрібно нічого сушити: усю роботу роблю я.</p>
+    <p class="wed-note">Букет на заручини, квіти з бабусиного саду, польові трави з поїздки в гори — у кожного свій привід зберегти квіти. Підійдуть і вже засушені вами квіти, але тоді вони збережуть той колір, який мають зараз.</p>
+    <ul class="steps">
+      <li><b>Надсилаєте квіти</b><span>Новою поштою, краще одразу після весілля, поки букет свіжий.</span></li>
+      <li><b>Пишете побажання</b><span>Фото й напис для композиції — у Telegram чи Direct.</span></li>
+      <li><b>Я сушу й заливаю</b><span>Живі квіти в смолу не заливають, тож спершу я їх висушую. Потім друкую фото, збираю композицію й заливаю смолою.</span></li>
+      <li><b>Отримуєте готовий виріб</b><span>Разом із сушкою це 1–2 місяці, столик — 4–6 місяців.</span></li>
+    </ul>
+    <div class="price">
+      <h3>Ціни</h3>
+      <ul>
+        <li>Серце з букетом<b>3 800 грн</b></li>
+        <li>Напис / фото до композиції<b>+200 / +300 грн</b></li>
+        <li>Гексагон або серце 13–15 см<b>2 500–2 800 грн</b></li>
+        <li>Підставочка з квітами<b>від 1 000 грн</b></li>
+        <li>Панно 35 см (плоска сушка квітів)<b>5 000 грн</b></li>
+        <li>Годинник 40 см, позолота, тонована чорна смола (14–21 день)<b>5 500 грн</b></li>
+        <li>Столик із букетом нареченої<b>16 000 грн</b></li>
+        <li>Сушка квітів<b>+500 грн</b></li>
+      </ul>
+      <small>Інший розмір чи форму, а також ваші цінні речі в композиції прорахую в Direct.</small>
+    </div>
+    <a class="btn main" href="https://ig.me/m/epoxy_kiss" target="_blank" rel="noopener">Домовитися про букет</a>
+  </div>
+</section>
+
+<section class="cat" id="catalog">
+  <div class="sh rv">
+    <div>
+      <div class="kick">Вироби під замовлення</div>
+      <h2>Столики, годинники й декор</h2>
+    </div>
+    <div class="tabs" role="tablist">
+      <button class="on" data-f="all">Усе</button>
+      <button data-f="tb">Столики</button>
+      <button data-f="cl">Годинники</button>
+      <button data-f="dc">Декор і подарунки</button>
+    </div>
+  </div>
+  <div class="grid">
+    <article class="card rv" data-c="tb"><div class="ph"><img src="img/tb-flowers.jpg" alt="Білий столик із живими квітами в смолі"></div><h3>Столик із квітами</h3><p>Ваші чи мої квіти, можна з деревом, фото чи іменем. 7–14 днів</p><div class="pr">від 4 000 грн</div><a class="ask" href="https://ig.me/m/epoxy_kiss" target="_blank" rel="noopener">Запитати про столик</a></article>
+    <article class="card rv" data-c="tb"><div class="ph"><img src="img/tb-sea-terrace.jpg" alt="Столик з ефектом моря і хвиль"></div><h3>Столик «Море»</h3><p>Також «Камінь», «Космос», «Абстракція». Діаметр 40–47 см</p><div class="pr">від 2 900 грн</div><a class="ask" href="https://ig.me/m/epoxy_kiss" target="_blank" rel="noopener">Запитати про столик</a></article>
+    <article class="card rv" data-c="tb"><div class="ph"><img src="img/tb-black-flowers.jpg" alt="Чорний столик із сухоцвітами"></div><h3>Чорний столик із сухоцвітами</h3><p>Глибока чорна смола й польові квіти</p><div class="pr">від 4 000 грн</div><a class="ask" href="https://ig.me/m/epoxy_kiss" target="_blank" rel="noopener">Запитати про столик</a></article>
+    <article class="card rv" data-c="tb"><div class="ph"><img src="img/tb-sea-oval.jpg" alt="Овальний столик з морською хвилею на металевих ніжках"></div><h3>Овальний столик із хвилею</h3><p>На металевих ніжках, для вітальні чи тераси</p><div class="pr">від 4 000 грн</div><a class="ask" href="https://ig.me/m/epoxy_kiss" target="_blank" rel="noopener">Запитати про столик</a></article>
+    <article class="card rv" data-c="cl"><div class="ph"><img src="img/cl-sun.jpg" alt="Годинник Українське сонце в пшеничному полі"></div><h3>Годинник «Українське сонце»</h3><p>Авторська техніка, на мапі України. 80 см – 1 м, з підсвіткою чи без</p><div class="pr">від 8 000 грн</div><a class="ask" href="https://ig.me/m/epoxy_kiss" target="_blank" rel="noopener">Запитати про годинник</a></article>
+    <article class="card rv" data-c="cl"><div class="ph"><img src="img/cl-white-gold.jpg" alt="Білий годинник зі смоли з золотими прожилками"></div><h3>Годинник «Мармур»</h3><p>Білий із золотими прожилками</p><div class="pr">від 2 600 грн (30 см)</div><a class="ask" href="https://ig.me/m/epoxy_kiss" target="_blank" rel="noopener">Запитати про годинник</a></article>
+    <article class="card rv" data-c="cl"><div class="ph"><img src="img/cl-agate.jpg" alt="Годинник зі смоли з ефектом агату"></div><h3>Годинник «Агат»</h3><p>Чорний, перлинний і золотий</p><div class="pr">від 2 600 грн (30 см)</div><a class="ask" href="https://ig.me/m/epoxy_kiss" target="_blank" rel="noopener">Запитати про годинник</a></article>
+    <article class="card rv" data-c="cl"><div class="ph"><img src="img/cl-mirror.jpg" alt="Білий годинник зі срібним дзеркальним краєм"></div><h3>Годинник зі срібним краєм</h3><p>Білий циферблат і дзеркальний декор</p><div class="pr">від 2 600 грн (30 см)</div><a class="ask" href="https://ig.me/m/epoxy_kiss" target="_blank" rel="noopener">Запитати про годинник</a></article>
+    <article class="card rv" data-c="dc"><div class="ph"><img src="img/dc-oysters.jpg" alt="Мушлі устриць із морем зі смоли"></div><h3>Устриці з морем</h3><p>Мушлі з бірюзовою водою й золотом</p><div class="pr">ціна в Direct</div><a class="ask" href="https://ig.me/m/epoxy_kiss" target="_blank" rel="noopener">Запитати</a></article>
+    <article class="card rv" data-c="dc"><div class="ph"><img src="img/dc-tray.jpg" alt="Овальна таця з польовими квітами в смолі"></div><h3>Підставки з квітами</h3><p>Для ванної, туалетного столика чи прикрас. 5–7 днів</p><div class="pr">від 750 грн</div><a class="ask" href="https://ig.me/m/epoxy_kiss" target="_blank" rel="noopener">Запитати</a></article>
+    <article class="card rv" data-c="dc"><div class="ph"><img src="img/dc-coasters.jpg" alt="Бірюзові підставки під чашки"></div><h3>Підстаканники</h3><p>Щоб скатертина лишалася чистою</p><div class="pr">від 250 грн за штуку</div><a class="ask" href="https://ig.me/m/epoxy_kiss" target="_blank" rel="noopener">Запитати</a></article>
+    <article class="card rv" data-c="dc"><div class="ph"><img src="img/dc-toy.jpg" alt="Новорічна іграшка зі смоли з оленем"></div><h3>Новорічні іграшки</h3><p>Понад 20 форм, у подарунковому пакуванні. 5 днів</p><div class="pr">від 80 грн</div><a class="ask" href="https://ig.me/m/epoxy_kiss" target="_blank" rel="noopener">Запитати</a></article>
+  </div>
+  <div class="also rv">
+    <p>Також роблю вази (1 800 грн), цукерниці (від 800 грн), подяки й таблички 30×40 см (4 000 грн), сумочки зі смоли (3 800–4 500 грн), столики «Квіти в молоці» (7 000 грн) і корпоративні подарунки з вашим логотипом (від 80 грн за штуку).</p>
+    <a class="btn ghost" href="https://ig.me/m/epoxy_kiss" target="_blank" rel="noopener">Обговорити ідею</a>
+  </div>
+</section>
+
+<section class="proc">
+  <div class="row rv">
+    <div class="ph"><img src="img/pr-pour.jpg" alt="Заливання смоли з блискітками"></div>
+    <div class="ph"><img src="img/pr-waves.jpg" alt="Роздування морських хвиль на смолі"></div>
+    <div class="ph"><img src="img/pr-swirl.jpg" alt="Розводи кольорової смоли"></div>
+  </div>
+  <div class="rv">
+    <div class="kick">Як я працюю</div>
+    <h2>Кожен виріб роблю руками від початку до кінця</h2>
+    <p class="lead">Найцікавіше в смолі — момент, коли з форми виходить готова річ. Повторити його точнісінько неможливо, тому кожна робота унікальна.</p>
+    <ul>
+      <li>Сама сушу квіти: з семи способів сушки залишила два, які найкраще зберігають колір.</li>
+      <li>Працюю з італійською смолою з УФ-фільтрами, яка має гарантію від пожовтіння 5 років.</li>
+      <li>Кожен виріб покриваю фінішним шаром: він блищить як лінза й додає ефектам глибини.</li>
+      <li>На замовлення додаю термопокриття: воно витримує до 175 °C і саме вирівнює дрібні подряпини.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="edu" id="learn">
+  <div class="rv">
+    <div class="kick">Навчання</div>
+    <h2>Хочете створювати зі смолою самі?</h2>
+    <p class="lead">Почати можна з маленької підставочки вдома або прийти на живий майстер-клас і за кілька годин піти з готовим годинником. Малювати вміти не потрібно: за весь час роботи студії на майстер-класах не було жодної зіпсованої роботи.</p>
+  </div>
+  <div class="cols">
+    <div class="ec rv">
+      <div class="ph"><img src="img/mk-student.jpg" alt="Учасниця майстер-класу з готовим годинником"></div>
+      <div class="in">
+        <h3>Живі майстер-класи у Вінниці</h3>
+        <ul>
+          <li>Групи до 4–7 людей, студія на просп. Юності, 44</li>
+          <li>Годинник, столик, «море в мушлі», підставки, іграшки</li>
+          <li>Ціна майстер-класу дорівнює ціні виробу, який ви забираєте</li>
+          <li>Індивідуально або в парі: ви обираєте день, техніку й виріб</li>
+          <li>Учасникам — список матеріалів і знижка в постачальників</li>
+        </ul>
+        <div class="pr">від 850 грн · індивідуально від 2 500 грн</div>
+        <a class="btn" href="https://ig.me/m/epoxy_kiss" target="_blank" rel="noopener">Записатися</a>
+      </div>
+    </div>
+    <div class="ec rv">
+      <div class="ph"><img src="img/mk-trays.jpg" alt="Підноси й підставки зі смоли з квітами"></div>
+      <div class="in">
+        <h3>Онлайн-навчання</h3>
+        <ul>
+          <li>Урок «Столик із квітами»: база, матеріали й окремий урок про квіти</li>
+          <li>Міні-курс «Сушка квітів» — 290 грн</li>
+          <li>Безкоштовний урок «Підставочка»: напишіть у Direct слово «Урок»</li>
+          <li>Можна вчитися з будь-якого міста</li>
+        </ul>
+        <div class="pr">урок — 980 грн</div>
+        <a class="btn" href="https://ig.me/m/epoxy_kiss" target="_blank" rel="noopener">Дізнатися деталі</a>
+      </div>
+    </div>
+    <div class="ec rv">
+      <div class="ph"><img src="img/mk-box.jpg" alt="Арт-бокс із матеріалами для роботи зі смолою"></div>
+      <div class="in">
+        <h3>Арт-бокси</h3>
+        <ul>
+          <li>Усе для першої підставочки вдома: смола, поталь, молд, рукавички, респіратор, фартух</li>
+          <li>S і M — на одну підставочку, L — на дві</li>
+          <li>За бажанням — уже висушені квіти й ваги</li>
+        </ul>
+        <div class="pr">від 1 000 до 2 050 грн</div>
+        <a class="btn" href="https://ig.me/m/epoxy_kiss" target="_blank" rel="noopener">Обрати бокс</a>
+      </div>
+    </div>
+  </div>
+  <p class="corp rv">Майстер-класи для людей від 18 років, крім вагітних, жінок, які годують грудьми, і людей зі схильністю до алергії. Реєстрація з передоплатою 50%. Є подарункові сертифікати на майстер-клас чи виріб і корпоративні майстер-класи. <a href="https://ig.me/m/epoxy_kiss" target="_blank" rel="noopener">Записатися в Direct</a></p>
+</section>
+
+<section class="me" id="about">
+  <div class="ph rv"><img src="img/me-table.jpg" alt="Світлана біля свого столика з квітами"></div>
+  <div class="rv">
+    <div class="kick">Про мене</div>
+    <h2>Мене звати Світлана</h2>
+    <p class="lead">Уже 5 років я працюю з епоксидною смолою у Вінниці.</p>
+    <p>Навесні 2022 року, після чотирьох місяців у Польщі, я повернулася в Україну й зрозуміла, що хочу жити й творити тільки тут. Тепер у Вінниці працює моя артстудія: тут я зберігаю весільні букети з усієї України, роблю столики й годинники під замовлення і навчаю інших.</p>
+    <p>Моя авторська техніка — «Українське сонце»: тепле золото й бронза, як стигла пшениця. Перший такий годинник у формі мапи України ми придумали разом із мамою, і тепер він висить у її кабінеті.</p>
+    <p>Мені важливо, щоб кожна річ мала свою історію і могла передаватися в родині з покоління в покоління.</p>
+    <div class="sig">Світлана</div>
+  </div>
+</section>
+
+<section class="rev">
+  <div class="rv">
+    <div class="kick">Відгуки</div>
+    <h2>Що кажуть клієнти й учениці</h2>
+    <p class="lead">Живі відгуки зібрані в Instagram, у закріплених історіях «Відгуки».</p>
+    <a class="btn ghost" href="https://www.instagram.com/epoxy_kiss/" target="_blank" rel="noopener">Читати відгуки</a>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="rv">
+    <div class="kick">Питання</div>
+    <h2>Перш ніж замовити</h2>
+  </div>
+  <div class="rv">
+    <details><summary>Як переслати весільний букет?</summary><p>Новою поштою, одразу після весілля, поки квіти свіжі: так вони краще збережуть колір. Живі квіти в смолу не заливають, тому спершу я їх сушу. Фото й напис для композиції надішліть у Telegram чи Direct.</p></details>
+    <details><summary>Чи пожовкне виріб з часом?</summary><p>Ні. Я працюю з італійською смолою з УФ-фільтрами, і на неї є гарантія від пожовтіння 5 років.</p></details>
+    <details><summary>Скільки чекати на виріб?</summary><p>Збереження букета разом із сушкою займає 1–2 місяці, столик із букетом — 4–6 місяців. Столики з моїми квітами — 7–14 днів, годинники — 14–21 день, дрібний декор — 5–7 днів.</p></details>
+    <details><summary>Можна зробити виріб з моїми квітами чи предметами?</summary><p>Так. Залити можна квіти, трави, фото та інші сухі речі, дорогі для вас. Можна додати логотип, ім'я, дату чи рядки з вірша.</p></details>
+    <details><summary>Як підібрати годинник під інтер'єр?</summary><p>Надішліть фото кімнати. Я підберу розмір від 30 см до 1 м за вільним місцем на стіні, золото чи срібло — за ручками, люстрою й металом в інтер'єрі, а колір — за текстилем і меблями, а не за стіною.</p></details>
+    <details><summary>Чи є готові вироби в наявності?</summary><p>Так, частину робіт можна забрати одразу. Що є зараз, показую в Instagram у закріпленій історії «Наявність», або просто напишіть мені.</p></details>
+    <details><summary>Як оплатити й отримати замовлення?</summary><p>Замовлення починаю після передоплати 50%. Готові вироби відправляю Новою поштою, великі годинники — вантажним відправленням, повністю застрахованим. У Вінниці можна забрати самостійно зі студії на просп. Юності, 44.</p></details>
+    <details><summary>Чи можна ставити гаряче й мити?</summary><p>Смола витримує до 80 °C, не б'ється, її можна мити. Якщо хочете ставити гарячий посуд, замовте термопокриття: воно витримує до 175 °C.</p></details>
+  </div>
+</section>
+
+<section class="end" id="contacts">
+  <div class="rv">
+    <div class="kick">Контакти</div>
+    <h2>Розкажіть, що хочете зберегти чи створити</h2>
+    <p class="lead">Напишіть у Direct з 8:00 до 22:00: розкажу про терміни, ціну й варіанти саме для вас. Студія: Вінниця, проспект Юності, 44.</p>
+    <div class="cta">
+      <a class="btn main" href="https://ig.me/m/epoxy_kiss" target="_blank" rel="noopener">Написати в Direct</a>
+      <a class="btn ghost" href="https://maps.app.goo.gl/jtboFEWAfPEsQ1AR7" target="_blank" rel="noopener">Майстерня на карті</a>
+    </div>
+  </div>
+  <div class="ph rv"><img src="img/tb-interior.jpg" alt="Столик із квітами в світлому інтер'єрі"></div>
+</section>
+
+</main>
+
+<footer>
+  <div class="big">Epoxy <i>Kiss</i></div>
+  <div class="fr">
+    <span>Артстудія епоксидної смоли · Вінниця, проспект Юності, 44</span>
+    <span><a href="https://www.instagram.com/epoxy_kiss/" target="_blank" rel="noopener">@epoxy_kiss</a> — студія й навчання · <a href="https://www.instagram.com/epoxy_kiss_art/" target="_blank" rel="noopener">@epoxy_kiss_art</a> — каталог робіт</span>
+    <span>© 2026</span>
+  </div>
+</footer>
+
+<a class="fab" href="https://ig.me/m/epoxy_kiss" target="_blank" rel="noopener" aria-label="Написати в Direct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg>Написати</a>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Як переслати весільний букет?","acceptedAnswer":{"@type":"Answer","text":"Новою поштою, одразу після весілля, поки квіти свіжі. Фото й напис для композиції надішліть у Telegram чи Direct."}},
+{"@type":"Question","name":"Скільки чекати на виріб?","acceptedAnswer":{"@type":"Answer","text":"Збереження букета разом із сушкою займає 1–2 місяці. Столик із букетом — 4–6 місяців."}},
+{"@type":"Question","name":"Можна зробити виріб з моїми квітами чи предметами?","acceptedAnswer":{"@type":"Answer","text":"Так. Столик можна зробити з моїми або вашими квітами, з деревом чи з предметами, дорогими для вас."}}
+]}
+</script>
+<script>
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));
+  const f=b.dataset.f;
+  document.querySelectorAll('.card').forEach(c=>c.hidden=!(f==='all'||c.dataset.c===f));
+}));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
